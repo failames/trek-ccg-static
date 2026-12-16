@@ -1,0 +1,11 @@
+{
+  "version": "cbd2dda96af6",
+  "sha256": "cbd2dda96af64de977ffbe7659a2b39177e1744692453d2516e58bfa6e457309",
+  "file": "trekccg-catalog.sqlite.gz",
+  "compressed": true,
+  "rawBytes": 11952128,
+  "gzipBytes": 3459746,
+  "cardCount": 5419,
+  "setCount": 89,
+  "generatedAt": "2026-12-16T20:19:43.410Z"
+}
